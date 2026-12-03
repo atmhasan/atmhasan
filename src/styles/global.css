@@ -225,6 +225,39 @@ body.certificate-viewer-open { overflow: hidden; }
 
 html[data-theme="dark"] .carousel-dot { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.06); }
 html[data-theme="dark"] .carousel-dot.active { background: var(--blue-600); border-color: var(--blue-600); box-shadow: 0 0 0 4px rgba(130,174,232,0.12); }
+.engagement-section { padding-bottom: 20px; }
+.engagement-section .section-heading { align-items: flex-start; }
+.engagement-section .section-heading svg { flex-shrink: 0; margin-top: 2px; }
+.engagement-section .section-heading h2 { line-height: 1.4; }
+.engagement-card { margin: 4px 22px 0; padding: 20px; border: 1px solid var(--line); border-left: 3px solid var(--blue-600); border-radius: 7px; min-width: 0; }
+.engagement-title-row { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; }
+.engagement-title-row > div { flex: 1 1 240px; min-width: 0; }
+.engagement-title-row h3 { margin: 0; color: var(--navy-950); font-size: 1rem; line-height: 1.5; }
+.engagement-event { margin: 5px 0 0; color: var(--blue-600); font-size: 1rem; line-height: 1.6; }
+.engagement-date, .engagement-location { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.engagement-date { flex-shrink: 0; padding-top: 2px; white-space: nowrap; }
+.engagement-date svg, .engagement-location svg { flex-shrink: 0; }
+.engagement-location { margin: 12px 0 0; }
+.engagement-description { margin: 12px 0 0; color: var(--ink); font-size: 1rem; line-height: 1.7; overflow-wrap: anywhere; }
+@media (max-width: 680px) {
+  .engagement-card { margin-inline: 14px; padding: 16px; }
+  .engagement-section .section-heading { padding-inline: 14px; }
+}
+.experience-roles { display: grid; gap: 16px; margin-top: 18px; }
+.experience-role { border-top: 1px solid var(--line); border-left: 3px solid var(--blue-600); padding: 16px 0 0 16px; min-width: 0; }
+.experience-role-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 20px; }
+.experience-role-heading h4 { margin: 0; color: var(--navy-950); font-size: 1rem; line-height: 1.5; }
+.experience-role-heading time { color: var(--blue-600); font-size: .875rem; font-weight: 650; white-space: nowrap; }
+.experience-role .timeline-responsibilities { margin-top: 12px; }
+@media (max-width: 680px) {
+  .experience-role { padding-left: 12px; }
+  .experience-role-heading { flex-direction: column; align-items: flex-start; }
+}
+.faq-items { padding: 0 22px 20px; }
+.faq-items details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.faq-items summary { cursor: pointer; color: var(--navy-950); font-size: 1rem; font-weight: 650; line-height: 1.5; }
+.faq-items p { color: var(--ink); font-size: 1rem; line-height: 1.7; margin-bottom: 0; }
+.faq-items summary:focus-visible { outline: 2px solid var(--blue-600); outline-offset: 5px; }
 .references-section { padding: 0 18px 16px; }
 .references-section .section-heading { padding-left: 0; }
 .references-header { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
@@ -476,7 +509,8 @@ html[data-theme="dark"] .site-footer { color: var(--muted); }
   .contact-modal-body { max-height: calc(100dvh - 165px); padding: 18px 20px 20px; }
   .contact-form-grid, .contact-modal-actions { grid-template-columns: 1fr; }
   .contact-form-full { grid-column: auto; }
-  .education-list, .publication-list, .certificate-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .education-list, .publication-list { grid-template-columns: 1fr; }
+  .certificate-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .certificate-viewer { width: min(calc(100% - 20px), 1120px); max-height: calc(100dvh - 20px); }
   .certificate-viewer-image { height: min(72dvh, 700px); padding: 10px; }
   .cv-button { font-size: 0; gap: 0; padding: 10px; min-width: 40px; }
@@ -501,7 +535,7 @@ html[data-theme="dark"] .site-footer { color: var(--muted); }
   .timeline-dot { left: -23px; }
   .timeline-title-row { display: block; }
   .timeline-title-row time { display: inline-block; margin-top: 6px; }
-  .timeline-responsibilities { display: none; }
+  .timeline-responsibilities { display: block; }
   .projects-grid { grid-template-columns: repeat(2, 1fr); }
   .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-inline: 0; }
   .skill-card { min-height: auto; padding: 13px 12px; }
@@ -566,3 +600,42 @@ html[data-theme="dark"] .site-footer { color: var(--muted); }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
   .reveal, .reveal-stagger > *, .reveal .stagger-children > *, .hero .hero-copy, .hero .portrait-wrap { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
+
+/* Keep long CV titles and dates readable on narrow screens. */
+.hero-headline { overflow-wrap: anywhere; line-height: 1.5; }
+.timeline-title-row { flex-wrap: wrap; gap: 1rem; }
+.timeline-title-row time { white-space: nowrap; }
+.metric-card span { font-size: .875rem; line-height: 1.5; }
+.contact-row { flex-wrap: wrap; }
+.skill-card, .timeline-card, .hero-copy { min-width: 0; }
+/* Responsive safeguards for long CV content and compact touch layouts. */
+.metric-card > div, .research-copy > div, .project-title h3,
+.item-title-row > *, .certificate-viewer-header > div { min-width: 0; overflow-wrap: anywhere; }
+.project-title svg, .section-heading svg { flex-shrink: 0; }
+
+@media (max-width: 900px) {
+  .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .projects-grid { grid-template-columns: 1fr; }
+  .timeline-responsibilities { font-size: .875rem; line-height: 1.65; }
+  .contact-row span, .contact-row a, .social-row a { font-size: .875rem; }
+  .skill-heading h3 { font-size: 1rem; line-height: 1.4; }
+  .skill-card ul { font-size: .875rem; line-height: 1.6; }
+  .menu-button, .cv-button, .theme-toggle { min-height: 44px; min-width: 44px; }
+  .brand { min-width: 0; }
+  .brand-logo { max-width: 100%; }
+  .header-inner { gap: 6px; }
+  .metric-card { min-width: 0; gap: 8px; padding: 10px; }
+  .metric-card strong { font-size: 1.125rem; }
+  .metric-card span { font-size: .8125rem; }
+}
+@media (max-width: 360px) {
+  .brand-logo, .site-header.is-scrolled .brand-logo { width: 120px; }
+  .metric-card { flex-direction: column; align-items: flex-start; }
+  .skill-card ul { grid-template-columns: 1fr; }
+}
+
+.contact-map { gap: 12px; }
+.contact-cv-button { min-height: 44px; }
+.contact-map > .contact-conversation-button { width: 100%; min-height: 44px; }

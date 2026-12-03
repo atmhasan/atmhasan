@@ -67,6 +67,13 @@ export interface AboutData {
 }
 
 export interface ExperienceItem {
+  roles?: {
+    id: string;
+    title: string;
+    startDate: string;
+    endDate: string;
+    responsibilities: string[];
+  }[];
   id: string;
   title: string;
   organization: string;

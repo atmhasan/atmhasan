@@ -1,12 +1,110 @@
 {
   "items": [
-    { "id": "bzcomposer", "title": "Business Management Solution (BZComposer)", "icon": "globe", "techStack": ["Java", "Spring Boot", "MySQL", "Team Leadership"], "description": "Business management solution to automate core business processes; delivered key features on time and improved operational efficiency.", "visible": true, "sortOrder": 4 },
-    { "id": "document-management", "title": "Enterprise Document Management System & Process Automation", "icon": "file", "techStack": ["Java", "Spring Boot", "OpenText Documentum", "Oracle 11g"], "description": "Automated document-processing workflows and improved document retrieval performance for a large-scale banking operation.", "visible": true, "sortOrder": 8 },
-    { "id": "myinvois", "title": "e-Invoicing Integration for MyInvois (Malaysia LHDNM)", "icon": "receipt", "techStack": ["PHP", "MySQL", "OAuth2 APIs", "UBL-JSON"], "description": "End-to-end e-Invoicing integration with real-time validation, digital signatures, and regulatory compliance.", "visible": true, "sortOrder": 5 },
-    { "id": "multimodal-rag", "title": "Multi-Modal RAG for Higher Education", "icon": "brain", "techStack": ["Python", "OCR", "FAISS/Chroma", "RAG", "Re-ranking"], "description": "Document question-answering system over PDFs, tables, scanned pages, and images with grounded answers.", "visible": true, "sortOrder": 1 },
-    { "id": "loan-prediction", "title": "Loan Prediction Model", "icon": "scale", "techStack": ["Python", "scikit-learn", "Cross-validation", "Model Tuning"], "description": "Predicts loan approval and credit risk using historical applicant data and tuned supervised-learning models.", "visible": true, "sortOrder": 2 },
-    { "id": "cybersecurity-risk", "title": "Cybersecurity Threat and Vulnerability Prediction", "icon": "brain", "techStack": ["Python", "scikit-learn", "Feature Engineering", "Explainability"], "description": "Predictive model for vulnerability prioritization, enterprise risk scoring, and explainable security decision support.", "visible": true, "sortOrder": 3 },
-    { "id": "election-results", "title": "Election Result Management System", "icon": "globe", "techStack": ["PHP", "Laravel", "MySQL", "High Availability"], "description": "National election-results platform designed for reliable processing, database availability, and performance under heavy loads.", "visible": true, "sortOrder": 6 },
-    { "id": "enterprise-erp", "title": "Enterprise Resource Planning (ERP)", "icon": "receipt", "techStack": ["Apache OFBiz", "J2EE", "MySQL", "Team Leadership"], "description": "ERP solution that automated core business processes and streamlined operations for multiple enterprise clients.", "visible": true, "sortOrder": 7 }
+    {
+      "id": "project-0",
+      "title": "BZComposer (Enterprise ERP Platform)",
+      "icon": "file",
+      "techStack": [
+        "Java",
+        "Spring Boot",
+        "Hibernate",
+        "Redis",
+        "Java Swing",
+        "MySQL"
+      ],
+      "description": "Next Bits: Hibernate data access and Redis caching; Refund and Return modules across web and desktop editions.",
+      "visible": true,
+      "sortOrder": 0
+    },
+    {
+      "id": "project-1",
+      "title": "LHDN MyInvois e-Invoicing Integration",
+      "icon": "file",
+      "techStack": [
+        "PHP",
+        "MySQL",
+        "OAuth2",
+        "UBL-JSON",
+        "Digital Signatures"
+      ],
+      "description": "Production retail POS integration in Malaysia with signed and unsigned invoice flows and real-time validation.",
+      "visible": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "project-2",
+      "title": "Election Result Management System (National Production)",
+      "icon": "file",
+      "techStack": [
+        "Laravel",
+        "MySQL",
+        "AWS EC2 (Linux)",
+        "Jasper Reports"
+      ],
+      "description": "National election platform with polling-center tablet capture, role-based approvals and National ID integration; 25% better performance under heavy load.",
+      "visible": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "project-3",
+      "title": "Banking Document Management & Process Automation",
+      "icon": "file",
+      "techStack": [
+        "Java",
+        "OpenText Documentum (DFC / WDK / xCP 2.x)",
+        "Content Server",
+        "Oracle 11g"
+      ],
+      "description": "Banking paperless-office automation covering digital signatures, approvals and OCR capture; 20% faster document retrieval.",
+      "visible": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "project-4",
+      "title": "Telecom EDMS",
+      "icon": "file",
+      "techStack": [
+        "OpenText Documentum",
+        "Oracle 11g",
+        "Crystal Reports"
+      ],
+      "description": "CSL Technologies Ltd.: Implemented an OpenText Documentum EDMS on Oracle 11g for the telecommunications sector, reducing document retrieval time by 35% and building operational reports with Crystal Reports.",
+      "visible": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "apache-ofbiz-erp",
+      "title": "Apache OFBiz ERP",
+      "icon": "receipt",
+      "techStack": ["J2EE", "Apache OFBiz", "MySQL"],
+      "description": "CSL Technologies Ltd.: Owned database design, system design, and requirements for customizing Apache OFBiz Accounting, HR, and reporting across multiple enterprise clients, guiding five developers on complex J2EE and MySQL issues.",
+      "visible": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "project-5",
+      "title": "Multimodal RAG for Higher Education",
+      "icon": "brain",
+      "techStack": [
+        "Python",
+        "OCR",
+        "Chroma",
+        "Ollama",
+        "Docker",
+        "ColQwen2 (research pilots)"
+      ],
+      "description": "Local Prototype & Ongoing PhD Research, 2025 – Present. Local QA over PDFs, tables and images, extended into modular reproducible Python pipelines with automated tests and Dockerized local deployments for privacy-preserving multimodal RAG, OCR/layout parsing and visual retrieval evaluation.",
+      "visible": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "support-ticket-management",
+      "title": "Support Ticket Management System (Government)",
+      "icon": "receipt",
+      "techStack": ["PHP", "MySQL"],
+      "description": "CSL Technologies Ltd.: Managed development of a government support ticket system automating customer-service workflows, improving resolution times by 20%.",
+      "visible": true,
+      "sortOrder": 7
+    }
   ]
 }

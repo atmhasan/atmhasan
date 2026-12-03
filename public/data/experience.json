@@ -1,9 +1,101 @@
 {
   "items": [
-    { "id": "python-instructor", "title": "Programming and ICT Instructor (Part-time)", "organization": "STEP IT Academy", "location": "Kuala Lumpur, Malaysia", "startDate": "Jul 2025", "endDate": "Present", "summary": "Deliver instructor-led Python and ICT training for beginner-to-intermediate learners.", "responsibilities": ["Teach programming fundamentals, object-oriented programming, data handling, and introductory analysis with pandas, NumPy, and Matplotlib.", "Prepare structured lesson plans, practical coding exercises, assignments, and debugging activities.", "Provide individual guidance, actionable feedback, and certification-preparation support."], "visible": true, "sortOrder": 1 },
-    { "id": "research-assistant", "title": "Research Assistant (PhD Research - Privacy-Preserving RAG)", "organization": "UniKL-MIIT", "location": "Kuala Lumpur, Malaysia", "startDate": "Jan 2025", "endDate": "Present", "summary": "Research and implement privacy-preserving multimodal RAG for higher education.", "responsibilities": ["Design document-intelligence workflows spanning OCR, parsing, chunking, embeddings, retrieval, re-ranking, grounding, and guardrails.", "Plan and evaluate experiments involving digital documents, scanned content, tables, and multimodal inputs.", "Prepare research reports and manuscripts on RAG, multimodal AI, privacy-aware systems, and higher-education applications."], "visible": true, "sortOrder": 2 },
-    { "id": "software-consultant", "title": "Software Development Consultant (Part-time, Remote)", "organization": "Consumer Safety Watch", "location": "San Diego, CA, USA", "startDate": "Mar 2018", "endDate": "Dec 2024", "summary": "Developed and supported backend services and integration components for enterprise applications.", "responsibilities": ["Designed and maintained REST APIs, backend modules, and microservice-style integrations.", "Improved reliability and performance through profiling, SQL optimization, log analysis, monitoring, and production troubleshooting.", "Collaborated through Agile planning, code reviews, technical documentation, and maintainable software delivery."], "visible": true, "sortOrder": 3 },
-    { "id": "manager-next-bits", "title": "Software Development Manager (Remote)", "organization": "Next Bits", "location": "Buena Park, CA, USA", "startDate": "Jul 2022", "endDate": "Aug 2024", "summary": "Led a six-member engineering team delivering enterprise software solutions.", "responsibilities": ["Managed task planning, technical reviews, delivery priorities, and engineering quality across Java and Spring Boot applications.", "Guided modernization of legacy components toward modular services with clearer ownership and maintainability.", "Improved team workflows through documentation standards, issue tracking, and structured development processes."], "visible": true, "sortOrder": 4 },
-    { "id": "manager-csl", "title": "Software Development Manager", "organization": "CSL Technologies Limited", "location": "Dhaka, Bangladesh", "startDate": "Dec 2014", "endDate": "Mar 2021", "summary": "Managed enterprise content-management and process-automation delivery.", "responsibilities": ["Supervised a five-member team building solutions with Java and OpenText Documentum.", "Directed requirement analysis, project planning, technical execution, and product delivery for enterprise clients.", "Coordinated Agile delivery and automated document workflows to improve efficiency, compliance support, and turnaround time."], "visible": true, "sortOrder": 5 }
+    {
+      "id": "role-0",
+      "title": "Programming and ICT Instructor (Part-time)",
+      "organization": "STEP IT Academy, Kuala Lumpur",
+      "location": "",
+      "startDate": "Jul 2025",
+      "endDate": "Present",
+      "summary": "",
+      "responsibilities": [
+        "Deliver hands-on instruction in Python, object-oriented programming, debugging, and data analysis (pandas, NumPy, Matplotlib)."
+      ],
+      "visible": true,
+      "sortOrder": 0
+    },
+    {
+      "id": "role-1",
+      "title": "Freelance e-Invoicing Integration Developer (MyInvois)",
+      "organization": "Retail POS Client, Malaysia",
+      "location": "",
+      "startDate": "Mar 2025",
+      "endDate": "May 2025",
+      "summary": "",
+      "responsibilities": [
+        "Engineered and deployed a production MyInvois (LHDN) e-invoicing integration for a retail POS system, implementing both digitally signed and unsigned invoice flows.",
+        "Built OAuth2 API authentication, UBL-JSON document generation, digital-signature handling, and real-time validation workflows. (PHP, MySQL)"
+      ],
+      "visible": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "role-2",
+      "title": "Software Development Manager (Remote)",
+      "organization": "Next Bits, Buena Park, CA, USA",
+      "location": "",
+      "startDate": "Jul 2022",
+      "endDate": "Aug 2024",
+      "summary": "",
+      "responsibilities": [
+        "Designed and implemented Hibernate data access and Redis caching to improve application load performance for BZComposer, an ERP-style platform with a Spring Boot web edition and Java Swing desktop edition on MySQL.",
+        "Engineered and oversaw delivery of new Refund and Return modules and resolved complex accounting and invoicing defects across both Spring Boot and Java Swing codebases.",
+        "Led a six-member engineering team across five countries (USA, Bangladesh, India, Pakistan, Egypt), running technical reviews, task allocation, issue tracking, and Agile delivery."
+      ],
+      "visible": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "role-3",
+      "title": "Software Development Consultant (Part-time, Remote)",
+      "organization": "Consumer Safety Watch, San Diego, CA",
+      "location": "",
+      "startDate": "Mar 2018",
+      "endDate": "Dec 2024",
+      "summary": "",
+      "responsibilities": [
+        "Developed REST API integrations connecting web forms to backend systems, integrated payment gateways, and managed Linux servers and hosted services for US-based web businesses.",
+        "Built and maintained WordPress, Shopify, e-commerce, and map-integrated real-estate web applications. (PHP, WordPress, Shopify)"
+      ],
+      "visible": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "role-4",
+      "title": "CSL Technologies Ltd.",
+      "organization": "Dhaka, Bangladesh",
+      "location": "",
+      "startDate": "Dec 2014",
+      "endDate": "Mar 2021",
+      "summary": "",
+      "responsibilities": [],
+      "visible": true,
+      "sortOrder": 4,
+      "roles": [
+        {
+          "id": "csl-manager",
+          "title": "Manager, Software Development",
+          "startDate": "Jan 2017",
+          "endDate": "Mar 2021",
+          "responsibilities": [
+            "Led a five-developer engineering team building Java and OpenText Documentum enterprise content management solutions, owning requirements analysis, database/system design, and hands-on problem solving.",
+            "Election Result Management System (Government, Production): Architected the MySQL database, wrote backend logic, and led delivery for a national election platform featuring polling-center tablet data capture, role-based approvals, and National ID system integration. Deployed on AWS EC2 (Linux) and ran in production for a national election, achieving 25% better performance under heavy load; implemented reporting with Jasper Reports. (Laravel, MySQL)",
+            "Enterprise Resource Planning (Apache OFBiz): Owned database design, system design, and requirements for customizing open-source Apache OFBiz (Accounting, HR, reporting) across multiple enterprise clients, guiding five developers on complex J2EE and MySQL issues.",
+            "Support Ticket Management System (Government): Managed development of a government support ticket system automating customer-service workflows, improving resolution times by 20%. (PHP, MySQL)"
+          ]
+        },
+        {
+          "id": "csl-engineer",
+          "title": "Software Engineer",
+          "startDate": "Dec 2014",
+          "endDate": "Dec 2016",
+          "responsibilities": [
+            "Banking Document Management & Process Automation: Developed custom Java components using Documentum Foundation Classes (DFC) and designed xCP 2.x process and workflow models for a banking paperless-office automation covering digital signatures, approvals, and OCR capture; improved document retrieval time by 20%. (OpenText Documentum, Content Server, Oracle 11g)",
+            "Telecom EDMS: Implemented an OpenText Documentum EDMS on Oracle 11g for the telecommunications sector, reducing document retrieval time by 35% and building operational reports with Crystal Reports.",
+            "Custom Integrations & Workflows: Designed and built custom web services, APIs, and workflow components using Documentum WDK and xCP 2.x."
+          ]
+        }
+      ]
+    }
   ]
 }

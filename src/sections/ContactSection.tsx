@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from "react";
-import { FaEnvelope, FaMapMarkerAlt, FaPaperPlane, FaPhoneAlt, FaTimes, FaWhatsapp } from "react-icons/fa";
+import { FaDownload, FaEnvelope, FaMapMarkerAlt, FaPaperPlane, FaPhoneAlt, FaTimes, FaWhatsapp } from "react-icons/fa";
 import type { ContactData, ProfileData } from "../types/portfolio";
 import { trackEvent } from "../utils/analytics";
 import { withBase } from "../utils/paths";
@@ -106,6 +106,9 @@ export const ContactSection = ({ contact, profile }: ContactSectionProps) => {
           <FaPaperPlane size={17} aria-hidden="true" />
           <span>Start a Conversation</span>
         </button>
+        <a className="contact-conversation-button contact-cv-button" href={withBase(profile.cvUrl)} download onClick={() => trackEvent("cv_download_click", { placement: "contact_banner", link_url: withBase(profile.cvUrl) })}>
+          <FaDownload size={17} aria-hidden="true" /><span>Download CV</span>
+        </a>
       </div>
     </section>
     <dialog
@@ -183,6 +186,7 @@ export const ContactSection = ({ contact, profile }: ContactSectionProps) => {
           <img className="theme-logo theme-logo-on-light" src={withBase("images/logo-light.png")} alt="" width={772} height={579} loading="lazy" />
           <img className="theme-logo theme-logo-on-dark" src={withBase("images/logo-dark.png")} alt="" width={771} height={579} loading="lazy" />
         </span>
+        <p>Senior Software Engineer &amp; Technical Lead · 10+ Years Experience</p>
         <p>Copyright {new Date().getFullYear()} atmhasan.com. All rights reserved.</p>
       </div>
     </footer>

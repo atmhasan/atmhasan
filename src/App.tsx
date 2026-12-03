@@ -13,6 +13,7 @@ import { ContactSection } from "./sections/ContactSection";
 import { useSectionReveal } from "./hooks/useSectionReveal";
 import { FloatingWhatsApp } from "./components/FloatingWhatsApp";
 import { ReferencesSection } from "./sections/ReferencesSection";
+import { EngagementSection } from "./sections/EngagementSection";
 import { SeoMetadata } from "./components/SeoMetadata";
 
 const App = () => {
@@ -32,7 +33,7 @@ const App = () => {
   return (
     <>
       <SeoMetadata data={data} />
-      <Header items={data.navigation.items} cvUrl={data.profile.cvUrl} />
+      <Header items={data.navigation.items} />
       <main>
         <HeroSection profile={data.profile} />
         <div className="shell metrics-grid reveal reveal-up reveal-stagger">
@@ -48,6 +49,7 @@ const App = () => {
           <SkillsSection skills={data.skills} />
           <AcademicSection education={data.education} publications={data.publications} />
           <CredentialsSection certifications={data.certifications} />
+          <EngagementSection />
           <ReferencesSection references={data.references} />
           <ContactSection contact={data.contact} profile={data.profile} />
         </div>

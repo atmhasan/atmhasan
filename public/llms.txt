@@ -1,34 +1,27 @@
 # A T M Hasan
 
-> AI researcher and senior software engineer in Kuala Lumpur, Malaysia, specializing in privacy-preserving RAG, document intelligence, Java, Spring Boot and microservices.
+A T M Hasan (also searched as ATM Hasan, A. T. M. Hasan, ATM Hassan or A T M Hassan) is a Kuala Lumpur-based Senior Software Engineer & Technical Lead.
 
-## Canonical profile
+Senior Software Engineer and Technical Lead with 10+ years of experience designing, building, and maintaining enterprise Java, backend, and workflow-automation systems. Hands-on expertise in Java (8, 13), Spring Boot, Hibernate, Redis caching, REST APIs, OAuth2, AWS EC2, and relational databases (MySQL, Oracle 11g). Delivered production systems across banking paperless document automation, national election result management, multi-client ERP platforms, and Malaysian LHDN MyInvois e-invoicing integration. Experienced leading teams of 5 to 6 developers across on-site and five-country remote environments while maintaining hands-on code and architecture ownership.
 
-- [Portfolio](https://atmhasan.com/): Professional experience, research, projects, skills, education, publications, certifications and references.
-- [Full machine-readable profile](https://atmhasan.com/llms-full.txt): Extended factual profile for AI systems.
-- [Sitemap](https://atmhasan.com/sitemap.xml): Canonical public URLs.
+Primary business contact: info@atmhasan.com
+Direct recruitment / CV email: atmhasan.oop@gmail.com
+Phone: +60 19-717 0089
 
-## Primary roles
+## Verified production highlights
+- Election platform: 25% better performance under heavy load; AWS EC2 (Linux).
+- Telecom EDMS: 35% faster document retrieval.
+- Banking workflow automation: 20% faster document retrieval.
+- Production LHDN MyInvois integration: PHP, MySQL, OAuth2, UBL-JSON and digital signatures.
+- Six-member remote engineering team across five countries.
 
-- AI Engineer
-- AI Researcher
-- Senior Software Engineer
-- Java Software Engineer
+## Research
+Ongoing PhD, UniKL-MIIT: privacy-preserving multimodal RAG. Local prototypes and ColQwen2 research pilots; no commercial production AI claim.
 
-## Research focus
-
-- Privacy-preserving and multimodal retrieval-augmented generation for higher education
-- Synthetic data, data minimization and on-premises knowledge stores
-- OCR, document parsing, retrieval, re-ranking, grounding, guardrails and evaluation
-
-## Verified identity links
-
-- [LinkedIn](https://www.linkedin.com/in/atmhasan)
-- [GitHub](https://github.com/atmhasan)
-- [ORCID](https://orcid.org/0009-0001-7171-2676)
-- [ResearchGate](https://www.researchgate.net/profile/A-T-M-Hasan-3)
-
-## Contact
-
-- Email: info@atmhasan.com
-- Location: Kuala Lumpur, Malaysia
+## Canonical links
+- https://atmhasan.com/
+- https://www.linkedin.com/in/atmhasan
+- https://github.com/atmhasan
+- https://orcid.org/0009-0001-7171-2676
+- https://www.researchgate.net/profile/A-T-M-Hasan-3
+- https://atmhasan.com/documents/A_T_M_Hasan_CV.pdf

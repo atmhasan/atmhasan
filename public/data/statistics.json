@@ -1,6 +1,6 @@
 {
   "items": [
-    { "id": "experience", "value": "12+", "label": "Years Experience", "icon": "calendar", "sortOrder": 1 },
+    { "id": "experience", "value": "10+", "label": "Years Experience", "icon": "calendar", "sortOrder": 1 },
     { "id": "projects", "value": "50+", "label": "Projects Delivered", "icon": "box", "sortOrder": 2 },
     { "id": "leadership", "value": "Team", "label": "Leadership", "icon": "users", "sortOrder": 3 },
     { "id": "research-focus", "value": "AI/RAG", "label": "Research Focus", "icon": "book", "sortOrder": 4 },

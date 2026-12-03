@@ -1,4 +1,11 @@
 {
-  "summary": "AI Engineer, AI Researcher, and Java Software Engineer with 12+ years building scalable enterprise systems using Java, Spring Boot, microservices, REST APIs, and databases. Focused on privacy-preserving RAG, document intelligence, and reliable AI-enabled software for real-world impact.",
-  "strengths": ["Backend Development", "Team Leadership", "REST APIs & Microservices", "AI / RAG & Document Intelligence", "Database Design & SQL Optimization", "System Reliability & Troubleshooting"]
+  "summary": "My work connects requirements, system design, and hands-on implementation. As a technical lead, I stay involved in code and architecture while guiding developers through technical reviews, problem solving, and delivery. Alongside engineering, I teach Python and programming fundamentals at STEP IT Academy. My ongoing PhD at UniKL-MIIT explores privacy-preserving multimodal RAG for higher education through local prototypes and reproducible research pipelines.",
+  "strengths": [
+    "Enterprise Java & Backend Systems",
+    "Team Leadership",
+    "Enterprise Integration",
+    "Workflow Automation",
+    "Database & System Design",
+    "Privacy-Preserving Multimodal RAG Research"
+  ]
 }

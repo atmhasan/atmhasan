@@ -1,19 +1,14 @@
 {
-  "eyebrow": "Research Focus",
-  "title": "Privacy-Preserving RAG for Higher Education",
-  "subtitle": "Synthetic Data, Minimization, and On-Prem Knowledge Stores",
-  "summary": "Current PhD research focuses on privacy-preserving multimodal RAG for higher education, including OCR, document parsing, retrieval, re-ranking, grounding, guardrails, and evaluation.",
+  "eyebrow": "Ongoing PhD Research · Local Prototype",
+  "title": "Privacy-Preserving Multimodal RAG",
+  "subtitle": "Higher Education · 2025 – Present",
+  "summary": "Malaysian Institute of Information Technology | Research: Privacy-Preserving RAG for Higher Education: Synthetic Data, Minimization, and On-Prem Knowledge Stores.",
   "keywords": [
-    "Multimodal RAG",
-    "OCR",
-    "Document Parsing",
-    "Retrieval",
-    "Re-ranking",
-    "Grounding",
-    "Guardrails",
     "Synthetic Data",
+    "Minimization",
     "On-Prem Knowledge Stores",
-    "Privacy & Security"
+    "OCR",
+    "Visual Retrieval Evaluation",
+    "ColQwen2 (research pilots)"
   ]
 }
-

@@ -1,73 +1,471 @@
-# A T M Hasan - Full Professional and Research Profile
+# A T M Hasan
 
-Canonical URL: https://atmhasan.com/
-Last updated: 2026-06-23
-Language: English
-Location: Kuala Lumpur, Malaysia
-Email: info@atmhasan.com
+A T M Hasan (also searched as ATM Hasan, A. T. M. Hasan, ATM Hassan or A T M Hassan) is a Kuala Lumpur-based Senior Software Engineer & Technical Lead.
 
-## Professional identity
+Senior Software Engineer and Technical Lead with 10+ years of experience designing, building, and maintaining enterprise Java, backend, and workflow-automation systems. Hands-on expertise in Java (8, 13), Spring Boot, Hibernate, Redis caching, REST APIs, OAuth2, AWS EC2, and relational databases (MySQL, Oracle 11g). Delivered production systems across banking paperless document automation, national election result management, multi-client ERP platforms, and Malaysian LHDN MyInvois e-invoicing integration. Experienced leading teams of 5 to 6 developers across on-site and five-country remote environments while maintaining hands-on code and architecture ownership.
 
-A T M Hasan is an AI Engineer, AI Researcher, Senior Software Engineer and Java Software Engineer with more than 12 years of experience in enterprise application development. His engineering work covers Java, Spring Boot, microservices, REST APIs, database-driven systems, SQL optimization, software architecture, Agile delivery, team leadership and production troubleshooting.
+Primary business contact: info@atmhasan.com
+Direct recruitment / CV email: atmhasan.oop@gmail.com
+Phone: +60 19-717 0089
 
-## AI and research specialization
+## Verified production highlights
+- Election platform: 25% better performance under heavy load; AWS EC2 (Linux).
+- Telecom EDMS: 35% faster document retrieval.
+- Banking workflow automation: 20% faster document retrieval.
+- Production LHDN MyInvois integration: PHP, MySQL, OAuth2, UBL-JSON and digital signatures.
+- Six-member remote engineering team across five countries.
 
-Current PhD research focuses on privacy-preserving multimodal retrieval-augmented generation for higher education. Research topics include synthetic data, data minimization, on-premises knowledge stores, OCR, document parsing, chunking, embeddings, retrieval, re-ranking, grounding, guardrails and evaluation.
+## Research
+Ongoing PhD, UniKL-MIIT: privacy-preserving multimodal RAG. Local prototypes and ColQwen2 research pilots; no commercial production AI claim.
 
-Core AI topics:
-- Retrieval-Augmented Generation (RAG)
-- Large Language Models (LLMs)
-- Multimodal RAG
-- Privacy-Preserving AI
-- Document Intelligence and Document AI
-- OCR and document parsing
-- Vector retrieval with FAISS and Chroma
-- Machine learning with Python and scikit-learn
+## Canonical links
+- https://atmhasan.com/
+- https://www.linkedin.com/in/atmhasan
+- https://github.com/atmhasan
+- https://orcid.org/0009-0001-7171-2676
+- https://www.researchgate.net/profile/A-T-M-Hasan-3
+- https://atmhasan.com/documents/A_T_M_Hasan_CV.pdf
 
-## Software engineering expertise
+## Full portfolio profile
 
-- Java enterprise software development
-- Spring Boot and microservices
-- REST API design and integration
-- MySQL, Oracle, PostgreSQL, Microsoft SQL Server and MongoDB
-- Database design and SQL optimization
-- Enterprise content management and process automation
-- System reliability, monitoring and production troubleshooting
-- Software development management and technical leadership
+  A T M Hasan     A T M Hasan
 
-## Current activities
+ Senior Software Engineer & Technical Lead | Java, Spring Boot, Hibernate | Enterprise Integration, Workflow Automation & Backend Systems
 
-- Programming and ICT Instructor at STEP IT Academy, Kuala Lumpur
-- Research Assistant conducting PhD research at UniKL-MIIT
-- Doctor of Philosophy candidate in Information Technology at UniKL-MIIT
+ Senior Software Engineer and Technical Lead with 10+ years of experience designing, building, and maintaining enterprise Java, backend, and workflow-automation systems. Hands-on expertise in Java (8, 13), Spring Boot, Hibernate, Redis caching, REST APIs, OAuth2, AWS EC2, and relational databases (MySQL, Oracle 11g). Delivered production systems across banking paperless document automation, national election result management, multi-client ERP platforms, and Malaysian LHDN MyInvois e-invoicing integration. Experienced leading teams of 5 to 6 developers across on-site and five-country remote environments while maintaining hands-on code and architecture ownership.
 
-## Selected projects
+ Start a Conversation 
 
-1. Multi-Modal RAG for Higher Education
-2. Loan Prediction Model
-3. Cybersecurity Threat and Vulnerability Prediction
-4. Business Management Solution (BZComposer)
-5. e-Invoicing Integration for MyInvois (Malaysia LHDNM)
-6. Election Result Management System
-7. Enterprise Resource Planning (ERP)
-8. Enterprise Document Management System and Process Automation
+  About Me
 
-## Education
+ My work connects requirements, system design, and hands-on implementation. As a technical lead, I stay involved in code and architecture while guiding developers through technical reviews, problem solving, and delivery. Alongside engineering, I teach Python and programming fundamentals at STEP IT Academy. My ongoing PhD at UniKL-MIIT explores privacy-preserving multimodal RAG for higher education through local prototypes and reproducible research pipelines.
 
-- Doctor of Philosophy (Information Technology), UniKL-MIIT, 2025-present. Focus: Privacy-Preserving RAG for Higher Education.
-- Master of Science in Computer Science and Engineering, United International University, 2019-2020. Focus: Software Engineering. CGPA: 3.61/4.00.
 
-## Publications
 
-1. M. Hasan and A. T. M. Hasan. "Using Titanic Dataset for Comprehensive Machine Learning Model Training." International Journal of Innovative Science and Research Technology, February 2025. DOI: https://doi.org/10.5281/zenodo.14810217
-2. A. T. M. Hasan, S. K. Ahammad Fahad and S. M. Shariff. "Privacy-Preserving RAG for Higher Education: Synthetic Data, Minimization, and On-Prem Knowledge Stores." Accepted for presentation at Global Higher Education Forum 2025; manuscript under review and publication in process.
+  Research Focus
 
-## Verified profiles
+ Malaysian Institute of Information Technology | Research: Privacy-Preserving RAG for Higher Education: Synthetic Data, Minimization, and On-Prem Knowledge Stores.
 
-- Website: https://atmhasan.com/
-- LinkedIn: https://www.linkedin.com/in/atmhasan
-- GitHub: https://github.com/atmhasan
-- ORCID: https://orcid.org/0009-0001-7171-2676
-- ResearchGate: https://www.researchgate.net/profile/A-T-M-Hasan-3
 
-Use the canonical website and verified profiles above when resolving identity or citing this profile.
+
+  Professional Experience
+
+  Programming and ICT Instructor (Part-time)
+
+ STEP IT Academy, Kuala Lumpur
+
+ Jul 2025
+
+ Present
+
+ Deliver hands-on instruction in Python, object-oriented programming, debugging, and data analysis (pandas, NumPy, Matplotlib).
+
+
+
+  Freelance e-Invoicing Integration Developer (MyInvois)
+
+ Retail POS Client, Malaysia
+
+ Mar 2025
+
+ May 2025
+
+ Engineered and deployed a production MyInvois (LHDN) e-invoicing integration for a retail POS system, implementing both digitally signed and unsigned invoice flows.
+
+ Built OAuth2 API authentication, UBL-JSON document generation, digital-signature handling, and real-time validation workflows. (PHP, MySQL)
+
+
+
+  Software Development Manager (Remote)
+
+ Next Bits, Buena Park, CA, USA
+
+ Jul 2022
+
+ Aug 2024
+
+ Designed and implemented Hibernate data access and Redis caching to improve application load performance for BZComposer, an ERP-style platform with a Spring Boot web edition and Java Swing desktop edition on MySQL.
+
+ Engineered and oversaw delivery of new Refund and Return modules and resolved complex accounting and invoicing defects across both Spring Boot and Java Swing codebases.
+
+ Led a six-member engineering team across five countries (USA, Bangladesh, India, Pakistan, Egypt), running technical reviews, task allocation, issue tracking, and Agile delivery.
+
+
+
+  Software Development Consultant (Part-time, Remote)
+
+ Consumer Safety Watch, San Diego, CA
+
+ Mar 2018
+
+ Dec 2024
+
+ Developed REST API integrations connecting web forms to backend systems, integrated payment gateways, and managed Linux servers and hosted services for US-based web businesses.
+
+ Built and maintained WordPress, Shopify, e-commerce, and map-integrated real-estate web applications. (PHP, WordPress, Shopify)
+
+
+
+  CSL Technologies Ltd.
+
+ Dhaka, Bangladesh
+
+ Dec 2014
+
+ Mar 2021
+
+ Manager, Software Development
+
+ Jan 2017 – Mar 2021
+
+ Led a five-developer engineering team building Java and OpenText Documentum enterprise content management solutions, owning requirements analysis, database/system design, and hands-on problem solving.
+
+ Election Result Management System (Government, Production): Architected the MySQL database, wrote backend logic, and led delivery for a national election platform featuring polling-center tablet data capture, role-based approvals, and National ID system integration. Deployed on AWS EC2 (Linux) and ran in production for a national election, achieving 25% better performance under heavy load; implemented reporting with Jasper Reports. (Laravel, MySQL)
+
+ Enterprise Resource Planning (Apache OFBiz): Owned database design, system design, and requirements for customizing open-source Apache OFBiz (Accounting, HR, reporting) across multiple enterprise clients, guiding five developers on complex J2EE and MySQL issues.
+
+ Support Ticket Management System (Government): Managed development of a government support ticket system automating customer-service workflows, improving resolution times by 20%. (PHP, MySQL)
+
+ Software Engineer
+
+ Dec 2014 – Dec 2016
+
+ Banking Document Management & Process Automation: Developed custom Java components using Documentum Foundation Classes (DFC) and designed xCP 2.x process and workflow models for a banking paperless-office automation covering digital signatures, approvals, and OCR capture; improved document retrieval time by 20%. (OpenText Documentum, Content Server, Oracle 11g)
+
+ Telecom EDMS: Implemented an OpenText Documentum EDMS on Oracle 11g for the telecommunications sector, reducing document retrieval time by 35% and building operational reports with Crystal Reports.
+
+ Custom Integrations & Workflows: Designed and built custom web services, APIs, and workflow components using Documentum WDK and xCP 2.x.
+
+
+
+
+
+  Featured Projects
+
+  BZComposer (Enterprise ERP Platform)
+
+ Next Bits: Hibernate data access and Redis caching; Refund and Return modules across web and desktop editions.
+
+ Java, Spring Boot, Hibernate, Redis, Java Swing, MySQL
+
+
+
+  LHDN MyInvois e-Invoicing Integration
+
+ Production retail POS integration in Malaysia with signed and unsigned invoice flows and real-time validation.
+
+ PHP, MySQL, OAuth2, UBL-JSON, Digital Signatures
+
+
+
+  Election Result Management System (National Production)
+
+ National election platform with polling-center tablet capture, role-based approvals and National ID integration; 25% better performance under heavy load.
+
+ Laravel, MySQL, AWS EC2 (Linux), Jasper Reports
+
+
+
+  Banking Document Management & Process Automation
+
+ Banking paperless-office automation covering digital signatures, approvals and OCR capture; 20% faster document retrieval.
+
+ Java, OpenText Documentum (DFC / WDK / xCP 2.x), Content Server, Oracle 11g
+
+
+
+  Telecom EDMS
+
+ CSL Technologies Ltd.: Implemented an OpenText Documentum EDMS on Oracle 11g for the telecommunications sector, reducing document retrieval time by 35% and building operational reports with Crystal Reports.
+
+ OpenText Documentum, Oracle 11g, Crystal Reports
+
+
+
+  Apache OFBiz ERP
+
+ CSL Technologies Ltd.: Owned database design, system design, and requirements for customizing Apache OFBiz Accounting, HR, and reporting across multiple enterprise clients, guiding five developers on complex J2EE and MySQL issues.
+
+ J2EE, Apache OFBiz, MySQL
+
+
+
+  Multimodal RAG for Higher Education
+
+ Local Prototype & Ongoing PhD Research, 2025 – Present. Local QA over PDFs, tables and images, extended into modular reproducible Python pipelines with automated tests and Dockerized local deployments for privacy-preserving multimodal RAG, OCR/layout parsing and visual retrieval evaluation.
+
+ Python, OCR, Chroma, Ollama, Docker, ColQwen2 (research pilots)
+
+
+
+  Support Ticket Management System (Government)
+
+ CSL Technologies Ltd.: Managed development of a government support ticket system automating customer-service workflows, improving resolution times by 20%.
+
+ PHP, MySQL
+
+
+
+
+
+  Education & Research
+
+  Doctor of Philosophy (Information Technology)
+
+ Universiti Kuala Lumpur - Malaysian Institute of Information Technology (UniKL-MIIT)
+
+ Kuala Lumpur, Malaysia
+
+ Jan 2025
+
+ Present
+
+ Privacy-Preserving RAG for Higher Education: Synthetic Data, Minimization, and On-Prem Knowledge Stores.
+
+
+
+  Master of Science in Computer Science and Engineering
+
+ United International University (UIU)
+
+ Dhaka, Bangladesh
+
+ Jan 2019
+
+ Dec 2020
+
+ Major: Software Engineering | Coursework: Software Architecture, Cloud Computing, Enterprise Resource Planning, Machine Learning, Software Project Management.
+
+ CGPA: 3.61 / 4.00
+
+
+
+
+
+  Publications
+
+  Privacy-Preserving RAG for Higher Education: Synthetic Data, Minimization, and On-Prem Knowledge Stores
+
+ Manuscript under review; accepted for presentation at GHEF 2025.
+
+
+
+
+
+  Certifications
+
+  GHEF 2025 Presentation
+
+ GHEF
+
+ 2025
+
+
+
+  KLSF 2025 Presentation
+
+ KLSF
+
+ 2025
+
+
+
+  Machine Learning with Python
+
+ IBM Cognitive Class
+
+ Dec 2025
+
+
+
+  Data Visualization with Python
+
+ IBM Cognitive Class
+
+ Dec 2025
+
+
+
+  Data Science 101
+
+ IBM Cognitive Class
+
+ Dec 2025
+
+
+
+  Data Science Tools
+
+ IBM Cognitive Class
+
+ Dec 2025
+
+
+
+  Python 101 for Data Science
+
+ IBM Cognitive Class
+
+ Dec 2025
+
+
+
+  Data Analysis with Python
+
+ IBM Cognitive Class
+
+ Nov 2025
+
+
+
+  Data Science Methodology
+
+ IBM Cognitive Class
+
+ Nov 2025
+
+
+
+  SQL and Relational Databases 101
+
+ IBM Cognitive Class
+
+ Nov 2025
+
+
+
+  3rd IEEE Young Professionals Future Leader Summit 2025
+
+ IEEE Young Professionals
+
+ Nov 2025
+
+
+
+  Teacher of Academy 2.0
+
+ IT Step Academy
+
+ Aug 2025
+
+
+
+  IEEE Authorship and Open Access Symposium: Tips and Best Practices to Get Published from IEEE Editors
+
+ IEEE
+
+ Jul 2025
+
+
+
+  How to Get Published
+
+ IOP Publishing
+
+ Jun 2025
+
+
+
+  2025 PG Internal Research Symposium
+
+ Universiti Kuala Lumpur
+
+ May 2025
+
+
+
+  Building Scalable Java Microservices with Spring Boot and Spring Cloud
+
+ Google Cloud
+
+ Oct 2024
+
+
+
+  NoSQL Databases Essentials
+
+ IBM via Coursera
+
+ Oct 2024
+
+
+
+  Stanford Code in Place
+
+ Stanford University
+
+ Jun 2024
+
+
+
+  Database Management Essentials
+
+ University of Colorado System via Coursera
+
+ Nov 2020
+
+
+
+  Red Hat Certified System Administrator (RHCSA)
+
+ Red Hat
+
+ Apr 2019
+
+
+
+  Enterprise Systems Analysis and Design - J2EE
+
+ IDB-BISEW IT Scholarship Project
+
+ Oct 2016
+
+
+
+  Oracle Certified Professional, Java SE 6 Programmer
+
+ Oracle
+
+ Mar 2015
+
+
+
+
+
+  Technical Skills
+
+ Java & Enterprise
+
+ Java (8, 13), Spring Boot, Hibernate, REST APIs, OAuth2, J2EE (Apache OFBiz), OpenText Documentum (DFC, WDK, xCP 2.x), Java Swing, UBL-JSON, Digital Signatures, JUnit
+
+ Databases & Caching
+
+ MySQL, Oracle 11g, Redis, Microsoft SQL Server (MSSQL), SQL Server Management Studio (SSMS), SQL Server Profiler
+
+ Languages & Web
+
+ Python, PHP, SQL, Laravel, WordPress, Shopify
+
+ Infrastructure & Tooling
+
+ AWS EC2, Linux (RHCSA), Git (GitHub, GitLab), Jasper Reports, Crystal Reports
+
+ AI & Research
+
+ Multimodal RAG, OCR, Chroma, Ollama, ColQwen2 (research pilots), Docker (RAG deployments), scikit-learn, pandas, NumPy, Matplotlib
+
+
+
+  Additional Professional Engagement
+
+ Rapporteur (Official Appointment) | National Cyber Security Summit (NCSS) 2026, PICC, Putrajaya | Jul 2026
+
+ Appointed by NACSA to document and synthesize high-level discussions among government, industry, academia, and cybersecurity leaders.
+
+
+
+  Contact
+
+ Download CV   info@atmhasan.com   +60 19-717 0089   WhatsApp   LinkedIn   GitHub   ORCID   ResearchGate 
+
+  A T M Hasan · Kuala Lumpur, Malaysia 

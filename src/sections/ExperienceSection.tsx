@@ -14,13 +14,27 @@ export const ExperienceSection = ({ experience }: { experience: ExperienceData }
             <span className="timeline-dot" aria-hidden="true" />
             <div className="timeline-card">
               <div className="timeline-title-row">
-                <div><h3>{item.title}</h3><p>{item.organization}, {item.location}</p></div>
+                <div><h3>{item.title}</h3><p>{item.organization}{item.location ? `, ${item.location}` : ""}</p></div>
                 <time>{item.startDate} - {item.endDate}</time>
               </div>
-              <p className="timeline-summary">{item.summary}</p>
-              <ul className="timeline-responsibilities">
+              {item.summary && <p className="timeline-summary">{item.summary}</p>}
+              {item.roles?.length ? (
+                <div className="experience-roles">
+                  {item.roles.map((role) => (
+                    <section className="experience-role" key={role.id} aria-labelledby={role.id}>
+                      <div className="experience-role-heading">
+                        <h4 id={role.id}>{role.title}</h4>
+                        <time>{role.startDate} – {role.endDate}</time>
+                      </div>
+                      <ul className="timeline-responsibilities">
+                        {role.responsibilities.map((responsibility) => <li key={responsibility}>{responsibility}</li>)}
+                      </ul>
+                    </section>
+                  ))}
+                </div>
+              ) : <ul className="timeline-responsibilities">
                 {item.responsibilities.map((responsibility) => <li key={responsibility}>{responsibility}</li>)}
-              </ul>
+              </ul>}
             </div>
           </article>
         ))}

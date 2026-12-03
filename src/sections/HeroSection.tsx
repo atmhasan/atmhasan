@@ -31,7 +31,7 @@ export const HeroSection = ({ profile }: { profile: ProfileData }) => (
       </div>
       <div className="portrait-wrap" aria-label={`Portrait of ${profile.name}`}>
         <div className="portrait-pattern" aria-hidden="true" />
-        <img src={withBase(profile.profileImage)} alt={`${profile.name}, AI Researcher and Senior Software Engineer`} width={1122} height={1402} loading="eager" decoding="async" fetchPriority="high" />
+        <img src={withBase(profile.profileImage)} alt={`${profile.name}, Senior Software Engineer and Technical Lead`} width={1122} height={1402} loading="eager" decoding="async" fetchPriority="high" />
       </div>
     </div>
   </section>

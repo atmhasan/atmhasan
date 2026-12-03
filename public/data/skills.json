@@ -1,9 +1,82 @@
 {
   "groups": [
-    { "id": "languages", "label": "Languages", "icon": "globe", "items": ["Java", "Python", "PHP", "ASP.NET/C#", "SQL"], "sortOrder": 2 },
-    { "id": "frameworks", "label": "Frameworks", "icon": "layers", "items": ["Spring Boot", "Microservices", "REST APIs", "Java Swing", "LangChain"], "sortOrder": 3 },
-    { "id": "databases", "label": "Databases", "icon": "database", "items": ["MySQL", "Oracle 11g", "PostgreSQL", "MS SQL Server", "MongoDB"], "sortOrder": 4 },
-    { "id": "ai-data", "label": "AI & Data", "icon": "brain", "items": ["RAG", "OCR", "FAISS/Chroma", "scikit-learn", "pandas, NumPy, Matplotlib"], "sortOrder": 1 },
-    { "id": "tools", "label": "Tools & Practices", "icon": "wrench", "items": ["Git", "Agile", "API Integration", "SQL Optimization", "Production Troubleshooting"], "sortOrder": 5 }
+    {
+      "id": "skills-0",
+      "label": "Java & Enterprise",
+      "icon": "layers",
+      "items": [
+        "Java (8, 13)",
+        "Spring Boot",
+        "Hibernate",
+        "REST APIs",
+        "OAuth2",
+        "J2EE (Apache OFBiz)",
+        "OpenText Documentum (DFC, WDK, xCP 2.x)",
+        "Java Swing",
+        "UBL-JSON",
+        "Digital Signatures",
+        "JUnit"
+      ],
+      "sortOrder": 0
+    },
+    {
+      "id": "skills-1",
+      "label": "Databases & Caching",
+      "icon": "database",
+      "items": [
+        "MySQL",
+        "Oracle 11g",
+        "Redis",
+        "Microsoft SQL Server (MSSQL)",
+        "SQL Server Management Studio (SSMS)",
+        "SQL Server Profiler"
+      ],
+      "sortOrder": 1
+    },
+    {
+      "id": "skills-2",
+      "label": "Languages & Web",
+      "icon": "globe",
+      "items": [
+        "Python",
+        "PHP",
+        "SQL",
+        "Laravel",
+        "WordPress",
+        "Shopify"
+      ],
+      "sortOrder": 2
+    },
+    {
+      "id": "skills-3",
+      "label": "Infrastructure & Tooling",
+      "icon": "wrench",
+      "items": [
+        "AWS EC2",
+        "Linux (RHCSA)",
+        "Git (GitHub, GitLab)",
+        "Jasper Reports",
+        "Crystal Reports"
+      ],
+      "sortOrder": 3
+    },
+    {
+      "id": "skills-4",
+      "label": "AI & Research",
+      "icon": "brain",
+      "items": [
+        "Multimodal RAG",
+        "OCR",
+        "Chroma",
+        "Ollama",
+        "ColQwen2 (research pilots)",
+        "Docker (RAG deployments)",
+        "scikit-learn",
+        "pandas",
+        "NumPy",
+        "Matplotlib"
+      ],
+      "sortOrder": 4
+    }
   ]
 }
