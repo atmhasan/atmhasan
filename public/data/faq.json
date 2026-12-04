@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "question": "Who is A T M Hasan, also searched as ATM Hasan or ATM Hassan?",
+      "answer": "A T M Hasan (also searched as ATM Hasan or ATM Hassan) is a Kuala Lumpur-based Senior Software Engineer and Technical Lead with 10+ years of enterprise Java, backend, integration and workflow-automation experience."
+    },
+    {
+      "question": "What enterprise systems has A T M Hasan delivered in production?",
+      "answer": "His experience includes banking document automation, a national election result platform on AWS EC2, BZComposer ERP, Apache OFBiz customization and Malaysian retail POS e-invoicing. The election platform achieved 25% better performance under heavy load; telecom and banking document retrieval improved by 35% and 20%, respectively."
+    },
+    {
+      "question": "Does A T M Hasan have production LHDN MyInvois integration experience?",
+      "answer": "Yes. From March to May 2025, he engineered and deployed a retail POS MyInvois integration in Malaysia using PHP, MySQL, OAuth2, UBL-JSON and digital signatures, supporting signed and unsigned invoice flows."
+    },
+    {
+      "question": "What is his PhD research focus at UniKL-MIIT?",
+      "answer": "His ongoing Information Technology PhD, begun January 2025, explores privacy-preserving RAG for higher education through synthetic data, minimization and on-prem knowledge stores. Multimodal document QA, OCR and visual retrieval are local prototypes and research pilots."
+    },
+    {
+      "question": "How can recruiters, clients or research collaborators contact A T M Hasan?",
+      "answer": "Email info@atmhasan.com for business and consulting or atmhasan.oop@gmail.com for direct recruitment. Connect on LinkedIn at https://www.linkedin.com/in/atmhasan or call / WhatsApp +60 19-717 0089 to discuss senior software engineering, technical leadership, Malaysia or remote opportunities and research collaboration."
+    }
+  ]
+}

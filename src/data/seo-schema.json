@@ -1,0 +1,164 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://atmhasan.com/#website",
+      "url": "https://atmhasan.com/",
+      "name": "A T M Hasan Portfolio",
+      "publisher": {
+        "@id": "https://atmhasan.com/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://atmhasan.com/#profile-page",
+      "url": "https://atmhasan.com/",
+      "name": "A T M Hasan | Senior Java Engineer, Tech Lead & RAG Researcher",
+      "description": "A T M Hasan: Senior Java Engineer & Tech Lead in Kuala Lumpur. 10+ years in Spring Boot, MyInvois and enterprise integration; privacy-preserving RAG research.",
+      "dateModified": "2026-12-04",
+      "mainEntity": {
+        "@id": "https://atmhasan.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://atmhasan.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://atmhasan.com/#breadcrumbs"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://atmhasan.com/#person",
+      "name": "A T M Hasan",
+      "alternateName": [
+        "ATM Hasan",
+        "A. T. M. Hasan",
+        "ATM Hassan",
+        "A T M Hassan"
+      ],
+      "jobTitle": "Senior Software Engineer & Technical Lead",
+      "url": "https://atmhasan.com/",
+      "image": "https://atmhasan.com/images/atm_hasan.png",
+      "email": "mailto:info@atmhasan.com",
+      "telephone": "+60 19-717 0089",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kuala Lumpur",
+        "addressCountry": "MY"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/atmhasan",
+        "https://github.com/atmhasan",
+        "https://orcid.org/0009-0001-7171-2676",
+        "https://www.researchgate.net/profile/A-T-M-Hasan-3"
+      ],
+      "knowsAbout": [
+        "Java (8, 13)",
+        "Spring Boot",
+        "Hibernate",
+        "Redis",
+        "REST APIs",
+        "OAuth2",
+        "MySQL",
+        "Oracle 11g",
+        "AWS EC2",
+        "Linux (RHCSA)",
+        "OpenText Documentum (DFC, WDK, xCP 2.x)",
+        "Apache OFBiz",
+        "LHDN MyInvois",
+        "UBL-JSON",
+        "Digital Signatures",
+        "Enterprise Integration",
+        "Workflow Automation",
+        "Python",
+        "Multimodal RAG",
+        "Privacy-Preserving AI",
+        "OCR",
+        "Chroma",
+        "Ollama"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "United International University (UIU)"
+        }
+      ],
+      "affiliation": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universiti Kuala Lumpur - Malaysian Institute of Information Technology (UniKL-MIIT)"
+        }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "Business and consulting",
+          "email": "info@atmhasan.com"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Direct recruitment",
+          "email": "atmhasan.oop@gmail.com"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Building Scalable Java Microservices with Spring Boot and Spring Cloud (coursework)",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Google Cloud"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Red Hat Certified System Administrator (RHCSA)",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Red Hat"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Oracle Certified Professional, Java SE 6 Programmer",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Oracle"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://atmhasan.com/#privacy-rag",
+      "headline": "Privacy-Preserving RAG for Higher Education: Synthetic Data, Minimization, and On-Prem Knowledge Stores",
+      "author": [
+        {
+          "@id": "https://atmhasan.com/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "S. K. A. Fahad"
+        },
+        {
+          "@type": "Person",
+          "name": "S. M. Shariff"
+        }
+      ],
+      "description": "Manuscript under review; accepted for presentation at GHEF 2025."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://atmhasan.com/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://atmhasan.com/"
+        }
+      ]
+    }
+  ]
+}
